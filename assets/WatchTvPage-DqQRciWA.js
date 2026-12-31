@@ -1,0 +1,1 @@
+import{j as t}from"./index-ECV8pcO-.js";import{M as r}from"./MediaWatchPage-D-vyLr3e.js";import"./index-DrnxBviE.js";import"./tabs-DXssum39.js";import"./strings.utils-DiVwqFSf.js";import"./chevron-left-zPPMfutC.js";function s(){return t.jsx(r,{type:"tv"})}export{s as default};
