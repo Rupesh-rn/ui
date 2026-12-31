@@ -13,7 +13,15 @@ export function TMDBProvider({ children }: { children: React.ReactNode }) {
     const images = tmdbOptions.images
 
     const tmdb = useMemo(
-        () => new TMDB(tmdbApiKey, { language, region, timezone, cache, images }),
+        () =>
+            new TMDB(tmdbApiKey, {
+                language,
+                region,
+                timezone,
+                cache,
+                images,
+                apiBaseUrl: "https://api.tmdb.org",
+            }),
         // eslint-disable-next-line react-hooks/exhaustive-deps
         [tmdbApiKey, language, region, timezone, cache]
     )
