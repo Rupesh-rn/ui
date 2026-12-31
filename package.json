@@ -24,7 +24,7 @@
         "@fastify/vite": "^8.4.1",
         "@fontsource-variable/geist": "^5.2.8",
         "@fontsource-variable/manrope": "^5.2.8",
-        "@lorenzopant/tmdb": "^1.15.1",
+        "@lorenzopant/tmdb": "github:Rupesh-rn/tmdb-sdk#main",
         "@omss/sdk": "^1.0.4",
         "@tailwindcss/vite": "^4.2.1",
         "class-variance-authority": "^0.7.1",
